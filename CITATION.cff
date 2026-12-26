@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this Windows research beta as Jordan Alexander Chai Ming Kang (2026). NeuroLab: EEG and ECG Analysis and Review (Version 1.0.0-beta.1) [Computer software]."
+type: software
+title: "NeuroLab: EEG and ECG Analysis and Review"
+authors:
+  - given-names: "Jordan Alexander Ming Kang"
+    family-names: "Chai"
+    alias: "Jordan Alexander Chai Ming Kang"
+    orcid: "https://orcid.org/0009-0009-5016-5675"
+    website: "https://jordanchaibuilds.com/"
+version: "1.0.0-beta.1"
+date-released: 2026-12-23
+url: "https://github.com/jordanmkchai/NeuroLab/releases/tag/v1.0.0-beta.1"
+

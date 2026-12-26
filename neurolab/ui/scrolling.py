@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Jordan Chai
 """Local mouse-wheel routing for scrollable Tkinter regions."""
 
 from __future__ import annotations

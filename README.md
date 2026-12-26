@@ -1,5 +1,7 @@
 # NeuroLab
 
+[Built by Jordan Chai](https://jordanchaibuilds.com/) · [Try NeuroLab Web](https://jordanchaibuilds.com/neuro/) · [Windows releases](https://github.com/jordanmkchai/NeuroLab/releases)
+
 Python desktop software for reviewing brain (EEG) and heart (ECG) recordings. The project brings waveform inspection, assisted analysis, manual corrections and spreadsheet reporting into one research workflow.
 
 ## Project highlights
@@ -28,3 +30,9 @@ python -m pytest tests -q
 ```
 
 Research software, not a clinical diagnostic tool. Detection and measurement accuracy remain under evaluation; this code sample makes no clinical or accuracy claims.
+
+## Author and citation
+
+Jordan Alexander Chai Ming Kang · [ORCID 0009-0009-5016-5675](https://orcid.org/0009-0009-5016-5675)
+
+For work using NeuroLab, cite the version you used. [CITATION.cff](CITATION.cff) describes the Windows research beta. The source in this repository is the scrolling example described above.
